@@ -106,7 +106,7 @@ VoiceGuard-AI/
 
 ```powershell
 
-git clone <YOUR\_GITHUB\_REPOSITORY\_URL>
+git clone https://github.com/NSrivastava1012/VoiceGuard-AI
 
 cd VoiceGuard-AI
 
